@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<title>Shamshyraq — Ulagat (презентация)</title>
+<!-- Слайдтардың бастапқы коды: slides/*.html, ортақ стиль: deck.css. PDF: браузерде ашып, Ctrl+P → «PDF ретінде сақтау». -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap">
+<style>* { margin: 0 } body { font: 32px/1.2 sans-serif; background:#5a4a3a } body > section { width: 1920px; height: 1080px; overflow: hidden; box-sizing: border-box; position: relative; isolation: isolate; margin: 0 auto 24px } aside { display: none } h1 { font-size: 96px; font-weight: 600 } h2 { font-size: 64px; font-weight: 600 } h3 { font-size: 44px; font-weight: 600 } x-shape { display: block } .bg { z-index: -1 } svg.ico { display: block } x-shape[kind=arrow-right] { clip-path: polygon(0 30%,60% 30%,60% 0,100% 50%,60% 100%,60% 70%,0 70%) } @page { size: 1920px 1080px; margin: 0 } @media print { body { background: none } body > section { margin: 0; break-after: page } } html { -webkit-print-color-adjust: exact; print-color-adjust: exact }</style>
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<section id="cover" class="cover" data-transition="fade" style="align-items:center;justify-content:center;text-align:center;padding:120px 190px">
+<img class="bg" src="images/bg.jpg" alt="">
+<img class="r" src="images/lamp.png" alt="Ulagat логотипі — шам" style="width:170px;height:170px;object-fit:contain;--i:0">
+<h1 class="r" style="font-family:var(--head);font-size:150px;font-weight:700;color:var(--ink);line-height:1;margin-top:10px;--i:1">Ulagat</h1>
+<p class="r" style="font-family:var(--head);font-size:64px;font-style:italic;font-weight:600;color:var(--rust);line-height:1.1;--i:2">Ғасырлар үні</p>
+<hr class="orn" style="margin:26px auto 26px">
+<p class="r" style="font-size:32px;width:1200px;color:var(--text);--i:3">Қазақстан тарихын сол заманның тұлғалары өздері айтып береді — ҰБТ-ға ЖИ арқылы дайындалу платформасы</p>
+<p class="r" style="font-size:28px;color:var(--ink);margin-top:36px;--i:4"><b>Команда Shamshyraq</b> · «Ақбөбек» лицейі, Ақтөбе</p>
+<p class="r" style="font-size:26px;color:var(--rust);margin-top:8px;--i:4">ITFest 2026 · History &amp; Culture in Motion · Тақырып №3</p>
+<p class="pill r" style="margin-top:28px;--i:5">ulagat.netlify.app</p>
+<aside>Сәлеметсіздер ме! Біз — «Шамшырақ» командасымыз. Біздің жоба — Ulagat, «Ғасырлар үні»: Қазақстан тарихын сол заманның тұлғалары өздері айтып беретін, ҰБТ-ға дайындайтын платформа.</aside>
+</section>
+
+<section id="problem" data-transition="fade">
+<img class="bg" src="images/bg.jpg" alt="">
+<h2 class="t r">Мәселе: тарихты жаттайды, бірақ түсінбейді</h2>
+<hr class="orn">
+<div class="cols" style="gap:48px">
+<ul class="b r" style="flex:1;font-size:30px;--i:1">
+<li><b>Ақпарат тым көп.</b> ҰБТ-дағы «Қазақстан тарихы» — сансыз дата мен есім.</li>
+<li><b>Жатталады — ұмытылады.</b> Оқушы даталарды емтихан үшін жаттайды, ал емтиханнан кейін бәрі ұмытылады.</li>
+<li><b>Тарих «жансыз».</b> Оқулықта тек құрғақ фактілер — оқиғаның артындағы адамдар, олардың ойы мен таңдауы көрінбейді.</li>
+<li><b>Сұрайтын адам жоқ.</b> «Неге?» деген сұраққа жауап беретін ұстаз әрдайым қасында бола бермейді, әсіресе ауылда.</li>
+</ul>
+<div class="r" style="position:relative;width:660px;height:600px;--i:2">
+<svg aria-label="Оқулықтар мен жатталатын даталар — үйілген кітаптар, ашық кітап және айналасында даталар" width="660" height="600" viewBox="0 0 660 600" style="position:absolute;left:0;top:0;width:660px;height:600px">
+<ellipse cx="330" cy="560" rx="270" ry="22" fill="#5e3a1a" opacity="0.18"/>
+<rect x="110" y="470" width="440" height="80" rx="10" fill="#6b3a1c" stroke="#3b2412" stroke-width="5"/>
+<rect x="124" y="482" width="412" height="56" rx="6" fill="#f3e6c8" stroke="#3b2412" stroke-width="3"/>
+<path d="M124 496 H536 M124 510 H536 M124 524 H536" stroke="#c9a978" stroke-width="2"/>
+<rect x="150" y="400" width="380" height="72" rx="10" fill="#8a4b1f" stroke="#3b2412" stroke-width="5"/>
+<rect x="164" y="411" width="352" height="50" rx="6" fill="#f3e6c8" stroke="#3b2412" stroke-width="3"/>
+<path d="M164 424 H516 M164 436 H516 M164 448 H516" stroke="#c9a978" stroke-width="2"/>
+<rect x="128" y="336" width="400" height="66" rx="10" fill="#a8772f" stroke="#3b2412" stroke-width="5"/>
+<rect x="142" y="346" width="372" height="46" rx="6" fill="#f3e6c8" stroke="#3b2412" stroke-width="3"/>
+<path d="M142 358 H514 M142 369 H514 M142 380 H514" stroke="#c9a978" stroke-width="2"/>
+<path d="M330 330 C270 300 190 296 120 312 L120 190 C190 174 270 178 330 208 Z" fill="#f8eed8" stroke="#3b2412" stroke-width="5" stroke-linejoin="round"/>
+<path d="M330 330 C390 300 470 296 540 312 L540 190 C470 174 390 178 330 208 Z" fill="#f8eed8" stroke="#3b2412" stroke-width="5" stroke-linejoin="round"/>
+<path d="M330 208 V330" stroke="#3b2412" stroke-width="5"/>
+<path d="M150 222 C200 212 260 214 306 232 M150 246 C200 236 260 238 306 256 M150 270 C200 260 260 262 306 280" stroke="#a8772f" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M354 232 C400 214 460 212 510 222 M354 256 C400 238 460 236 510 246 M354 280 C400 262 460 260 510 270" stroke="#a8772f" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M455 330 L455 372 L470 360 L485 372 L485 318" fill="#8a4b1f" stroke="#3b2412" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#a8772f" stroke-width="3" stroke-dasharray="6 10" stroke-linecap="round">
+<path d="M250 200 C210 150 150 120 96 104"/><path d="M330 190 C330 140 330 100 330 70"/><path d="M410 200 C450 150 510 120 566 104"/><path d="M190 300 C130 290 80 270 52 236"/><path d="M470 300 C530 290 580 270 608 236"/>
+</g>
+</svg>
+<p class="pill" style="position:absolute;left:10px;top:60px;width:150px;font-size:40px;font-family:var(--head);font-weight:700;padding:2px 0;background:#f6ecd8">1218</p>
+<p class="pill" style="position:absolute;left:255px;top:10px;width:150px;font-size:40px;font-family:var(--head);font-weight:700;padding:2px 0;background:#f6ecd8">1465</p>
+<p class="pill" style="position:absolute;left:500px;top:60px;width:150px;font-size:40px;font-family:var(--head);font-weight:700;padding:2px 0;background:#f6ecd8">1731</p>
+<p class="pill" style="position:absolute;left:0px;top:180px;width:110px;font-size:40px;font-family:var(--head);font-weight:700;padding:2px 0;background:#f6ecd8">552</p>
+<p class="pill" style="position:absolute;left:550px;top:180px;width:110px;font-size:44px;font-family:var(--head);font-weight:700;padding:0;background:#f6ecd8;color:var(--rust)">?</p>
+</div>
+</div>
+<aside>ҰБТ-дағы тарихта дата мен есім өте көп. Оқушылар көбіне даталарды жаттайды, ал жаттанды білім тез ұмытылады. Оқулықта оқиғаның артындағы адам көрінбейді, ал сұрақ қоятын адам әрдайым бола бермейді.</aside>
+</section>
+
+<section id="audience" data-transition="fade">
+<img class="bg" src="images/bg.jpg" alt="">
+<h2 class="t r">Мақсатты аудитория: кімге арналған?</h2>
+<hr class="orn">
+<div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+<div class="row" style="align-items:stretch">
+<div class="card r" style="flex:1;--i:1">
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+<p class="eyebrow" style="text-align:left">НЕГІЗГІ</p>
+<h3>Оқушылар</h3>
+<p>ҰБТ-ға дайындалып жүрген 10–11-сынып оқушылары — тарихты жаттап емес, <b>түсініп</b> тапсыру үшін.</p>
+</div>
+<div class="card r" style="flex:1;--i:2">
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg>
+<p class="eyebrow" style="text-align:left">САБАҚТА</p>
+<h3>Мұғалімдер</h3>
+<p>Сабақты <b>тірілтетін</b> қосымша құрал: оқушылар тұлғаны тыңдап, оған өздері сұрақ қояды.</p>
+</div>
+<div class="card r" style="flex:1;--i:3">
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M16 4a4 4 0 0 1 0 8M22 21a7 7 0 0 0-4-6"/></svg>
+<p class="eyebrow" style="text-align:left">ҚЫЗЫҒУШЫЛАР</p>
+<h3>Жастар мен ата-аналар</h3>
+<p>Өз елінің тарихын ұлы тұлғалардың <b>өз аузынан</b> естігісі келетін әр адам.</p>
+</div>
+</div>
+<p class="pill r" style="margin-top:56px;--i:4"><b>Барлығына қолжетімді:</b> тегін · тіркелусіз · телефон мен компьютерде · қазақ және орыс тілдерінде</p>
+</div>
+<aside>Платформа ең алдымен ҰБТ-ға дайындалып жүрген 10–11-сынып оқушыларына арналған — тарихты жаттап емес, түсініп тапсыру үшін. Мұғалімдер оны сабақта қолдана алады, ал тарихқа қызығатын кез келген адам тұлғаларды өз аузынан тыңдай алады. Бәрі тегін және тіркелусіз.</aside>
+</section>
+
+<section id="solution" data-transition="fade">
+<img class="bg" src="images/bg.jpg" alt="">
+<h2 class="t r" style="font-size:60px">Шешім: тарихты оқыма — сол заманның адамынан тыңда</h2>
+<hr class="orn" style="margin-bottom:30px">
+<div style="display:flex;gap:44px;align-items:center" class="r">
+<img class="face" src="images/qadyrgali.jpg" alt="Қадырғали Жалайыр портреті" style="width:150px;height:150px">
+<p style="font-size:28px;flex:1"><b>Тарихты оны көрген адам айтады.</b> Отырар қорғанысын — тарихшы <b>Қадырғали Жалайыр</b>, Қазақ хандығының құрылуын — <b>Мұхаммед Хайдар Дулати</b> өз аузымен әңгімелейді.</p>
+<img class="face" src="images/dulati.jpg" alt="Мұхаммед Хайдар Дулати портреті" style="width:150px;height:150px">
+</div>
+<div class="row r" style="gap:20px;margin-top:40px;align-items:center;--i:1">
+<div class="step"><svg  style="width:48px;height:48px;color:var(--rust)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z"/></svg><p class="k">ТЫҢДА</p><p class="d">тұлғаның даусымен айтылған әңгіме</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><svg  style="width:48px;height:48px;color:var(--rust)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg><p class="k">ТЕКСЕР</p><p class="d">ҰБТ форматындағы тест</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><svg  style="width:48px;height:48px;color:var(--rust)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-12 7l-6 2 2-6a8 8 0 1 1 16-3z"/></svg><p class="k">СҰРА</p><p class="d">ұлы тұлғамен ЖИ-сұхбат</p></div>
+</div>
+<div class="row r" style="margin-top:36px;gap:30px;--i:2">
+<p class="small" style="flex:1"><b>ҰБТ-ға сай құрылым.</b> Курс ҰБТ спецификациясы бойынша құрылған, сабақтар ретімен өтеді.</p>
+<p class="small" style="flex:1"><b>Прогресс сақталады.</b> Өткен сабақтар мен тест нәтижелері профильде көрінеді.</p>
+</div>
+<aside>Біздің шешім — тарихты оқулықтан емес, оны көрген адамнан тыңдау. Отырар қорғанысын Қадырғали Жалайыр, Қазақ хандығының құрылуын Мұхаммед Хайдар Дулати айтады. Әр сабақ үш қадамнан тұрады: тыңда, тексер, сұра.</aside>
+</section>
+
+<section id="ai" data-transition="fade">
+<img class="bg" src="images/bg.jpg" alt="">
+<h2 class="t r">ЖИ-дің рөлі: сәндік емес, мағыналы</h2>
+<hr class="orn" style="margin-bottom:34px">
+<div class="cols" style="align-items:flex-start;gap:56px">
+<div class="r" style="display:flex;flex-direction:column;gap:22px;width:250px;align-items:center;--i:1">
+<img class="face" src="images/farabi.jpg" alt="Әл-Фараби портреті" style="width:130px;height:130px">
+<p class="cap"><b>Әл-Фараби</b></p>
+<img class="face" src="images/abai.jpg" alt="Абай портреті" style="width:130px;height:130px">
+<p class="cap"><b>Абай</b></p>
+<img class="face" src="images/baitursynuly.jpg" alt="Ахмет Байтұрсынұлы портреті" style="width:130px;height:130px">
+<p class="cap"><b>Ахмет Байтұрсынұлы</b></p>
+</div>
+<ul class="b r" style="flex:1;font-size:28px;--i:2">
+<li><b>Ұлы тұлғамен бетпе-бет.</b> Әл-Фараби, Абай, Ахмет Байтұрсынұлы оқушының кез келген сұрағына өз атынан, өз заманының көзқарасымен жауап береді (Google Gemini).</li>
+<li><b>Тарихи шындық.</b> Тұлға тек өз заманын біледі: болашақ туралы сұрасаң, білмейтінін айтады.</li>
+<li><b>«Бұл қайдан?»</b> Әр жауаптың астында дереккөз тұрады — тұлғаның шығармасы немесе тарихи дерек.</li>
+<li><b>Тірі дауыс.</b> Әр тұлғаның өз даусы бар: әңгімелер мен Абайдың жауаптары дыбысталған (ElevenLabs).</li>
+<li><b>Қауіпсіз орта.</b> Дөрекі сөз, қазіргі саясат, ұлтаралық және діни дау тақырыптары сүзіледі.</li>
+</ul>
+</div>
+<aside>Жасанды интеллект бізде сән үшін емес. Оқушы ұлы тұлғамен бетпе-бет сөйлеседі, бірақ тұлға тек өз заманын біледі. Әр жауаптың астында дереккөз бар, әр тұлғаның өз даусы бар. Қауіпті тақырыптар сүзіледі.</aside>
+</section>
+
+<section id="tech" data-transition="fade">
+<img class="bg" src="images/bg.jpg" alt="">
+<h2 class="t r">Технологиялар мен құралдар</h2>
+<hr class="orn">
+<div class="row" style="gap:32px;align-items:stretch">
+<div class="card r" style="flex:0.8;--i:1">
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+<h3>Платформа</h3>
+<p><b>Веб-сайт:</b> HTML, CSS, JavaScript</p>
+<p style="margin-top:12px"><b>Сервер:</b> Netlify Functions</p>
+<p style="margin-top:12px"><b>Хостинг:</b> Netlify</p>
+</div>
+<div class="card r" style="flex:1;--i:2">
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+<h3>Сайттың ішіндегі ЖИ</h3>
+<p><b>Google Gemini API</b> — тұлғаларға «сөйлеу» мүмкіндігін береді: сұхбаттың миы</p>
+<p style="margin-top:12px"><b>ElevenLabs</b> — мәтінді дауысқа айналдырады: әр тұлғаның өз даусы</p>
+</div>
+<div class="card r" style="flex:1.3;--i:3">
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L2 10l8-8z"/></svg>
+<h3>Әзірлеуде қолданылған ген. ЖИ</h3>
+<p><b>Claude Code</b> (Anthropic) — сайттың кодын жазуға және презентацияны жасауға көмекші</p>
+<p style="margin-top:10px"><b>ChatGPT Go</b> (OpenAI) — логотип, шам-белгі және профиль аватарларын жасау</p>
+<p style="margin-top:10px"><b>ElevenLabs</b> — сабақтар мен жауаптарды дыбыстау</p>
+</div>
+</div>
+<p class="note r" style="margin-top:36px;--i:4">ЖИ — көмекші, ал жауапкершілік бізде: барлық дата, дерек және тест сұрақтарын команда өзі тексеріп, түзетті.</p>
+<aside>Сайт HTML, CSS, JavaScript-пен жасалған, Netlify-да тұр. Сұхбаттың миы — Google Gemini, дауыс — ElevenLabs. Әзірлеуде Claude Code, ChatGPT Go және ElevenLabs қолдандық. ЖИ — тек көмекші: барлық деректерді өзіміз тексердік.</aside>
+</section>
+
+<section id="stage" data-transition="fade">
+<img class="bg" src="images/bg.jpg" alt="">
+<h2 class="t r">Әзірлік деңгейі: жұмыс істейтін прототип (MVP)</h2>
+<hr class="orn" style="margin-bottom:30px">
+<p class="lead r" style="font-size:28px;--i:1"><b>Бұл — жай идея емес.</b> Сайт қазір жұмыс істейді: <b>ulagat.netlify.app</b></p>
+<ul class="b r" style="font-size:26px;margin-top:12px;--i:1">
+<li><b>2 толық сабақ</b> «Орта ғасыр» бөлімінен — дыбысталған әңгіме, «ҰБТ-ға керек» деректер және 14 сұрақтық ҰБТ тесті (A/B/C деңгейлері, сәйкестендіру, контекстік тапсырма)</li>
+<li><b>3 ұлы тұлғамен ЖИ-сұхбат</b> — Абай дауыспен жауап береді</li>
+<li><b>Профиль мен прогресс</b>, қазақ/орыс тілі, жарық және қараңғы тақырып</li>
+</ul>
+<div class="row r" style="gap:36px;margin-top:10px;justify-content:center;--i:2">
+<img class="shot" src="images/home.jpg" alt="Ulagat басты беті" style="width:480px;height:300px">
+<img class="shot" src="images/lesson.jpg" alt="Отырар қорғанысы сабағы" style="width:480px;height:300px">
+<img class="shot" src="images/talk.jpg" alt="Ұлы тұлғамен сұхбат беті" style="width:480px;height:300px">
+</div>
+<aside>Бұл жай идея емес — сайт қазір жұмыс істейді. Орта ғасыр бөлімінің екі толық сабағы, ҰБТ форматындағы 14 сұрақтық тест, үш тұлғамен ЖИ-сұхбат дайын. Скриншоттарда басты бет, сабақ және сұхбат беті.</aside>
+</section>
+
+<section id="roadmap" data-transition="fade">
+<img class="bg" src="images/bg.jpg" alt="">
+<h2 class="t r">Даму жоспары: алда не бар?</h2>
+<hr class="orn">
+<div class="row" style="gap:28px;align-items:stretch;flex:1;max-height:520px">
+<div class="card r" style="flex:1;--i:1">
+<p class="big" style="font-size:96px;text-align:left">I</p>
+<h3 style="font-size:38px;margin-top:10px">Толық курс</h3>
+<p>ҰБТ-ның барлық тақырыбына сабақ пен дыбыс — бірінші дәуірден соңғысына дейін</p>
+</div>
+<div class="card r" style="flex:1;--i:2">
+<p class="big" style="font-size:96px;text-align:left">II</p>
+<h3 style="font-size:38px;margin-top:10px">Жаңа тұлғалар</h3>
+<p>Шоқан Уәлиханов, Абылай хан, Әлихан Бөкейхан, Қожа Ахмет Ясауи және басқалар</p>
+</div>
+<div class="card r" style="flex:1;--i:3">
+<p class="big" style="font-size:96px;text-align:left">III</p>
+<h3 style="font-size:38px;margin-top:10px">Мұғалімге</h3>
+<p>Мұғалімге арналған бөлім: бүкіл сыныптың прогресін бір жерден көру</p>
+</div>
+<div class="card r" style="flex:1;--i:4">
+<p class="big" style="font-size:96px;text-align:left">IV</p>
+<h3 style="font-size:38px;margin-top:10px">Әр қолда</h3>
+<p>Мобильді қосымша және ағылшын тілі</p>
+</div>
+</div>
+<aside>Алдағы жоспар: ҰБТ-ның барлық тақырыбына сабақ, жаңа тұлғалар, мұғалімге арналған бөлім және мобильді қосымша мен ағылшын тілі.</aside>
+</section>
+
+<section id="team" data-transition="fade">
+<img class="bg" src="images/bg.jpg" alt="">
+<h2 class="t r">Команда «Шамшырақ» және рөлдер</h2>
+<hr class="orn" style="margin-bottom:20px">
+<p class="lead r" style="text-align:center;font-size:28px;--i:1">«Ақбөбек» лицейі, Ақтөбе қ.</p>
+<p class="r" style="text-align:center;font-size:26px;margin-top:8px;--i:1">Үш оқушы — бір мақсат. Идеяны, мазмұнды және тексерісті бірге жасадық, ал әрқайсымыздың өз жауапкершілігіміз бар:</p>
+<div class="row" style="gap:40px;margin-top:64px;align-items:stretch">
+<div class="card r" style="flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;--i:2">
+<div style="width:150px;height:150px;border-radius:50%;border:5px solid var(--gold);background:var(--ink);display:flex;align-items:center;justify-content:center"><p style="font-family:var(--head);font-size:64px;font-weight:700;color:#f0d9a8">МС</p></div>
+<h3 style="margin-top:20px;font-size:40px">Мұқтар Сайлау</h3>
+<p style="color:var(--rust);font-size:26px">10 «C» · команда капитаны</p>
+<p style="margin-top:10px;font-size:26px">Жоба идеясы және сайттың дизайны</p>
+</div>
+<div class="card r" style="flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;--i:3">
+<div style="width:150px;height:150px;border-radius:50%;border:5px solid var(--gold);background:var(--ink);display:flex;align-items:center;justify-content:center"><p style="font-family:var(--head);font-size:64px;font-weight:700;color:#f0d9a8">ЕР</p></div>
+<h3 style="margin-top:20px;font-size:40px">Ерғали Рүстембек</h3>
+<p style="color:var(--rust);font-size:26px">10 «C»</p>
+<p style="margin-top:10px;font-size:26px">Презентация және дыбыстау</p>
+</div>
+<div class="card r" style="flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;--i:4">
+<div style="width:150px;height:150px;border-radius:50%;border:5px solid var(--gold);background:var(--ink);display:flex;align-items:center;justify-content:center"><p style="font-family:var(--head);font-size:64px;font-weight:700;color:#f0d9a8">ЖН</p></div>
+<h3 style="margin-top:20px;font-size:40px">Жансерік Нұрсігір</h3>
+<p style="color:var(--rust);font-size:26px">10 «B»</p>
+<p style="margin-top:10px;font-size:26px">Тарихи мазмұн: ҰБТ материалдары және тарихи тұлғалар</p>
+</div>
+</div>
+<aside>Біз «Ақбөбек» лицейінің оқушыларымыз. Мұқтар — капитан, идея мен дизайн. Ерғали — презентация мен дыбыстау. Жансерік — тарихи мазмұн мен ҰБТ материалдары.</aside>
+</section>
+
+<section id="sources" data-transition="fade" style="padding:140px 190px 120px">
+<img class="bg" src="images/bg.jpg" alt="">
+<h2 class="t r">Дереккөздер</h2>
+<hr class="orn" style="margin-bottom:28px">
+<div class="cols" style="align-items:flex-start;gap:56px">
+<div class="r" style="flex:1;--i:1">
+<p class="small" style="font-weight:700;color:var(--rust);letter-spacing:2px">ҰБТ ЖӘНЕ ОҚУЛЫҚТАР</p>
+<ul class="b small" style="margin-top:6px;font-size:24px">
+<li>ҰТО. ҰБТ «Қазақстан тарихы» пәнінің спецификациясы, 2026</li>
+<li>Мектеп оқулықтары: «Қазақстан тарихы» (орта ғасыр), 6–7-сыныптар</li>
+</ul>
+<p class="small" style="font-weight:700;color:var(--rust);letter-spacing:2px;margin-top:8px">БАСТАПҚЫ ДЕРЕККӨЗДЕР</p>
+<ul class="b small" style="margin-top:6px;font-size:24px">
+<li>Мұхаммед Хайдар Дулати. «Тарих-и Рашиди», 1541–1546 жж.</li>
+<li>Қадырғали Жалайыр. «Жами ат-тауарих» («Шежірелер жинағы»), 1602 ж.</li>
+<li>Орхон-Енисей жазбалары (Күлтегін, Тоныкөк ескерткіштері, VIII ғ.)</li>
+<li>Әл-Фараби. «Қайырымды қала тұрғындарының көзқарастары», «Бақытқа жету жолы», «Музыканың ұлы кітабы»</li>
+<li>Абай Құнанбайұлы. «Қара сөздер», «Ғылым таппай мақтанба» (1886)</li>
+<li>Ахмет Байтұрсынұлы. «Қырық мысал» (1909), «Маса» (1911), «Оқу құралы» (1912), «Тіл – құрал» (1914)</li>
+</ul>
+<p class="small" style="font-style:italic;margin-top:4px">Суреттер: тұлғалардың портреттері — интернеттегі ашық дереккөздер; логотип пен аватарлар — ChatGPT Go</p>
+</div>
+<div class="card r" style="width:400px;display:flex;flex-direction:column;align-items:center;text-align:center;--i:2">
+<img src="images/qr.png" alt="ulagat.netlify.app сайтына апаратын QR-код" style="width:260px;height:260px;object-fit:contain">
+<p style="font-size:26px;font-weight:700;color:var(--ink);margin-top:14px">ulagat.netlify.app</p>
+<p style="font-family:var(--head);font-size:34px;font-style:italic;font-weight:600;color:var(--rust);line-height:1.15;margin-top:18px">«Тарих кітапта ғана емес — ол тірі әңгімеде»</p>
+<p style="font-family:var(--head);font-size:56px;font-weight:700;color:var(--ink);margin-top:14px">Рақмет!</p>
+</div>
+</div>
+<aside>Біздің дереккөздеріміз: ҰБТ спецификациясы, мектеп оқулықтары және тұлғалардың өз шығармалары. QR-код арқылы сайтқа кіруге болады. Тыңдағандарыңызға рақмет!</aside>
+</section>
+
+</body>
+</html>
