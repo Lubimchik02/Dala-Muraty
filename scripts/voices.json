@@ -1,0 +1,57 @@
+{
+  "_readme": "Әр әңгімешінің даусы. provider: elevenlabs немесе azure (.env-тегі кілтке қарай). ElevenLabs voice_id-ті elevenlabs.io → Voices бөлімінен көшіріп қойыңыз. Azure-да қазақ дауысы екеу: kk-KZ-DauletNeural (ер), kk-KZ-AigulNeural (әйел) — әңгімешілерді pitch (биіктік) және rate (жылдамдық) арқылы ажыратамыз.",
+  "provider": "elevenlabs",
+  "_showcase": "Іріктеуге көрсетілетін сабақтар — әдепкіде тек осылар дыбысталады. Барлығын дыбыстау: npm run tts -- --all",
+  "showcase": [
+    "mongol",
+    "khanate"
+  ],
+  "elevenlabs": {
+    "model": "eleven_v3",
+    "language_code": "kk",
+    "voices": {
+      "ulagat": "Xb7hH8MSUJpSbSDYk0k2",
+      "qadyrgali": "pqHfZKP75CvOlQylNhV4",
+      "dulati": "JBFqnCBsd6RMkjVDRZzb",
+      "farabi": "onwK4e9ZLuTAKqWW03F9",
+      "tole": "nPczCjzI2devNBz1zQrb",
+      "bukhar": "CwhRBWXzGAHq8TQ4Fs17",
+      "abai": "nPczCjzI2devNBz1zQrb"
+    }
+  },
+  "azure": {
+    "voices": {
+      "ulagat": {
+        "name": "kk-KZ-AigulNeural",
+        "pitch": "0%",
+        "rate": "0%"
+      },
+      "farabi": {
+        "name": "kk-KZ-DauletNeural",
+        "pitch": "-4%",
+        "rate": "-10%"
+      },
+      "qadyrgali": {
+        "name": "kk-KZ-DauletNeural",
+        "pitch": "-8%",
+        "rate": "-6%"
+      },
+      "dulati": {
+        "name": "kk-KZ-DauletNeural",
+        "pitch": "+2%",
+        "rate": "-4%"
+      },
+      "tole": {
+        "name": "kk-KZ-DauletNeural",
+        "pitch": "-12%",
+        "rate": "-12%"
+      },
+      "bukhar": {
+        "name": "kk-KZ-DauletNeural",
+        "pitch": "-14%",
+        "rate": "-8%"
+      }
+    }
+  },
+  "_voices_note": "Стандарт ElevenLabs дауыстары: ulagat=Alice (ұстаз), qadyrgali=Bill (қарт), dulati=George (әңгімеші), farabi=Daniel, tole=Brian, bukhar=Roger. Voice Design дауысы болса — Voice ID-ін осында қойыңыз."
+}

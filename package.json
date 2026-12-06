@@ -1,0 +1,19 @@
+{
+  "name": "tulgamen-soilesu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ИИ-платформа: ұлы тұлғалармен сөйлесу және олардан күн сайын сабақ алу (ITFest 2026, History & Culture in Motion)",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "mock": "node -e \"process.env.MOCK='1'; require('./server.js')\"",
+    "tts": "node scripts/tts.js",
+    "tts:check": "node scripts/tts.js --dry-run",
+    "netlify:login": "npx --yes netlify-cli@27.20.1 login",
+    "netlify:link": "npx --yes netlify-cli@27.20.1 link",
+    "deploy": "npx --yes netlify-cli@27.20.1 deploy --prod --no-build --dir public"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}

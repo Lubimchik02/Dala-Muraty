@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="kk" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ulagat — Ұлы тұлғалармен сөйлес</title>
+  <meta name="description" content="Ulagat (Ұлағат): ұлы тұлғалармен сөйлес және олардан күн сайын сабақ ал — Әл-Фараби, Абай, Ахмет Байтұрсынұлы.">
+  <meta name="theme-color" content="#0b0806">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/webp" href="img/ulagat-lamp.webp?v=3">
+  <link rel="apple-touch-icon" href="img/ulagat-lamp.webp?v=3">
+</head>
+<body>
+  <!-- Шамдар: көне заманда шәкірт шам жарығында оқыған. Безендіру ғана, экран оқу құралдарынан жасырын. -->
+  <!-- Үңгір: тас қабырға, Тамғалы петроглифтері (тек шам-тінтуір жарығында көрінеді), шам жарығы -->
+  <div class="cave" aria-hidden="true">
+    <div class="cave-wall"></div>
+    <div class="cave-art"></div>
+    <div class="cave-art2"></div>
+    <div class="cave-light"></div>
+    <div class="cave-dark"></div>
+  </div>
+  <div class="candles" aria-hidden="true">
+    <div class="candle c1"><span class="c-glow"></span><span class="wax"></span><span class="c-flame"></span><span class="c-smoke"></span></div>
+    <div class="candle c2"><span class="c-glow"></span><span class="wax"></span><span class="c-flame"></span><span class="c-smoke"></span></div>
+    <div class="candle c3"><span class="c-glow"></span><span class="wax"></span><span class="c-flame"></span><span class="c-smoke"></span></div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="Ulagat — басты бет">
+      <!-- Логотип «Шам»: білім шамы. Жалын — алтын, шам — ақ сызық. -->
+      <span class="brand-mark" aria-hidden="true"><img class="am-dark" src="img/ulagat-lamp.webp" alt="" width="40" height="40"><img class="am-light" src="img/ulagat-lamp-light.webp" alt="" width="40" height="40"></span>
+      <span class="brand-text">
+        <span class="wordmark" role="img" aria-label="Ulagat"></span>
+        <small data-i18n="tagline">Ұлы тұлғалардан үйрен</small>
+      </span>
+    </a>
+    <nav class="mainnav" id="mainNav" aria-label="Menu"></nav>
+    <div class="topbar-right">
+      <!-- Тақырып: қараңғы (шам жанып тұр) ⇄ жарық (шамдар сөнеді) -->
+      <button type="button" id="themeToggle" class="theme-btn"></button>
+      <div class="lang-switch" role="group" aria-label="Тіл / Язык">
+        <button type="button" data-lang="kk">ҚАЗ</button>
+        <button type="button" data-lang="ru">РУС</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <p data-i18n="disclaimer"></p>
+    <p data-i18n="privacy"></p>
+    <p class="footer-meta">
+      ITFest 2026 · History &amp; Culture in Motion · <span data-i18n="voiceCredit"></span> ·
+      <button type="button" id="demoToggle" class="link-btn"></button>
+    </p>
+  </footer>
+
+  <script src="js/steppe.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/course.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

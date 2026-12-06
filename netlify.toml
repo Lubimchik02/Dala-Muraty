@@ -1,0 +1,33 @@
+# Netlify баптауы. Сыртқа тек public/ беріледі; чат — netlify/functions/chat.js (api/chat.js-ті орайды).
+# Қауіпсіздік тақырыптары lib/headers.js-пен бірдей (өзгертсеңіз, мұнда да жаңартыңыз).
+
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+  command = ""
+
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["lib/**", "public/js/data.js", "api/**"]
+
+[[redirects]]
+  from = "/api/chat"
+  to = "/.netlify/functions/chat"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    "Content-Security-Policy" = "default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+    "X-Content-Type-Options" = "nosniff"
+    "X-Frame-Options" = "DENY"
+    "Referrer-Policy" = "strict-origin-when-cross-origin"
+    "Permissions-Policy" = "camera=(), geolocation=(), microphone=(self)"
+    "Cross-Origin-Opener-Policy" = "same-origin"
+    "Strict-Transport-Security" = "max-age=63072000; includeSubDomains"
+
+[[headers]]
+  for = "/audio/*"
+  [headers.values]
+    "Cache-Control" = "public, max-age=86400"
